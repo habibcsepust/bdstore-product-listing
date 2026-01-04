@@ -1,11 +1,11 @@
 import { useState } from 'react'
 import ProductData from './Component/ProductData.json';
 import ProductListing from './Component/ProductListing.jsx';
+import ClasComponent from './Component/ClassComponent.jsx';
 import './App.css'
 
 function App() {
   // console.log("ProductData: "+ProductData);
-  const [count, setCount] = useState(0)
   let items = [];
   items = ProductData.map((item)=>(
   <ProductListing key={item.id} 
@@ -20,9 +20,15 @@ function App() {
 
   
   return (
+    <div>
       <div className='allProduct'>
         {items}
       </div>
+      <div className='classComponent'>
+        <ClasComponent message="Hello Class Component" />
+      </div>
+    </div>
+      
   )
 }
 

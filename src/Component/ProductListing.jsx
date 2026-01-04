@@ -12,7 +12,7 @@ const ProductListing = (props) => {
       <p className='common'>Count: {count}</p>
       <p><strong>Description:</strong> {description}</p>
       <p><strong>Category:</strong> {category}</p>
-      <button>Add To Cart</button>
+      <button className='add-to-cart'>Add To Cart</button>
     </div>
   );
 };
